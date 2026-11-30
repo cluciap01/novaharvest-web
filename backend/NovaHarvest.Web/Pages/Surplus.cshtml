@@ -28,6 +28,14 @@ else
 
 <p>Precio de excedente: @Model.DiscountedPrice.ToString("0.00") € / kg</p>
 
+<p>Prueba: @(Model.Surplus.PricePerKg * 0.7m)</p>
+
+@* PHP: 
+    <p>Precio de excedente: <?= number_format($discountedPrice, 2) ?> € / kg</p>
+   ASP:
+    <p>Precio de excedente: <%= FormatNumber(discountedPrice, 2) %> € / kg</p>
+*@
+
 <p>Kilos disponibles: @Model.AvailableKg</p>
 
 <p>@Model.Boxes cajas de 5 kg y @Model.LooseKg kg sueltos</p>

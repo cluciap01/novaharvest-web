@@ -54,7 +54,6 @@ C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\ob
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\scopedcss\bundle\NovaHarvest.Web.styles.css
-C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-m2a1grfbc1-m2a1grfbc1.gz
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.development.json
@@ -62,3 +61,4 @@ C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\ob
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\swae.build.ex.cache
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.genruntimeconfig.cache
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\ref\NovaHarvest.Web.dll
+C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-2fs45ou1eb-2fs45ou1eb.gz
