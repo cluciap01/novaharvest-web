@@ -1,0 +1,41 @@
+@page
+
+@model SurplusModel
+@{
+    ViewData["Title"] = "Excedente destacado";
+}
+
+<h1>Excedente destacado</h1>
+
+<h2>@Model.Surplus.Product</h2>
+
+<p>Productor: @Model.Surplus.Producer (@Model.Surplus.Village)</p>
+
+<p>Cosecha: @Model.Surplus.HarvestDate.ToString("dd/MM/yyyy")</p>
+
+<p>Consumir antes del: @Model.ConsumeBefore.ToString("dd/MM/yyyy")</p>
+
+@if (Model.IsUrgent)
+{
+    <p class="urgent">Días para consumirlo: @Model.DaysToConsume</p>
+}
+else
+{
+    <p>Días para consumirlo: @Model.DaysToConsume</p>
+}
+
+<p>Precio original: @Model.Surplus.PricePerKg.ToString("0.00") € / kg</p>
+
+<p>Precio de excedente: @Model.DiscountedPrice.ToString("0.00") € / kg</p>
+
+<p>Kilos disponibles: @Model.AvailableKg</p>
+
+<p>@Model.Boxes cajas de 5 kg y @Model.LooseKg kg sueltos</p>
+
+<p>Valor del excedente: @Model.SurplusValue.ToString("0.00") €</p>
+
+<p>Estado: @Model.Status</p>
+
+<p>Nota del productor: @(Model.Surplus.Note ?? "Sin observaciones")</p>
+
+<button disabled="@Model.IsSoldOut">Reservar</button>

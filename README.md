@@ -207,3 +207,17 @@ En mi caso, tengo que comparar las dos horas para comprobar si existe alguna dif
 Si no coinciden, no significa que la aplicación esté funcionando mal, sino que los entornos pueden tener zonas horarias diferentes.  
 Para conseguir que coincidan, se puede configurar la zona horaria del contenedor.
 
+## UT3 
+# Memoria (README.md)
+
+URL           Fichero .cshtml                    PageModel
+/             Pages/Index.cshtml                 No tiene
+/about        Pages/About.cshtml                 No tiene
+/status       Pages/Status.cshtml                Page/Status.cshtml.cs
+/surplus      Pages/Surplus.cshtml               Page/Surplus.cshtml.cs
+/ticket       Pages/Reservations/Ticket.cshtml   No tiene
+
+# Explicación fichero especial:
+_ViewImports.cshtml: importa los espacios de nombres y establece el namespace de las páginas Razor.
+_ViewStart.cshtml: establece el layout que utilizarán las páginas.
+Shared/_Layout.cshtml: contiene la estructura común de la web, como la cabecera, el menú de navegación, el contenido principal y el pie de página
