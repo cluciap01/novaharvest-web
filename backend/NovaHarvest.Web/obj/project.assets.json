@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\chris\\.nuget\\packages\\": {}
+    "C:\\Users\\alumno.DAM2-14\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\chris\\Desktop\\Proyecto-Pablo\\novaharvest-web\\backend\\NovaHarvest.Web\\NovaHarvest.Web.csproj",
+      "projectUniqueName": "C:\\Users\\alumno.DAM2-14\\Desktop\\DWES-Pablo\\novaharvest-web\\novaharvest-web\\backend\\NovaHarvest.Web\\NovaHarvest.Web.csproj",
       "projectName": "NovaHarvest.Web",
-      "projectPath": "C:\\Users\\chris\\Desktop\\Proyecto-Pablo\\novaharvest-web\\backend\\NovaHarvest.Web\\NovaHarvest.Web.csproj",
-      "packagesPath": "C:\\Users\\chris\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\chris\\Desktop\\Proyecto-Pablo\\novaharvest-web\\backend\\NovaHarvest.Web\\obj\\",
+      "projectPath": "C:\\Users\\alumno.DAM2-14\\Desktop\\DWES-Pablo\\novaharvest-web\\novaharvest-web\\backend\\NovaHarvest.Web\\NovaHarvest.Web.csproj",
+      "packagesPath": "C:\\Users\\alumno.DAM2-14\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\alumno.DAM2-14\\Desktop\\DWES-Pablo\\novaharvest-web\\novaharvest-web\\backend\\NovaHarvest.Web\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\chris\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\alumno.DAM2-14\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -70,7 +70,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

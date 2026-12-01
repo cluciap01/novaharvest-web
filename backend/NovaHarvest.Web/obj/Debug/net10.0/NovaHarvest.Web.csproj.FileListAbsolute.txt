@@ -18,7 +18,6 @@ C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backe
 C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\scopedcss\bundle\NovaHarvest.Web.styles.css
-C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-jzg9u7bj7v-jzg9u7bj7v.gz
 C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.development.json
@@ -62,3 +61,6 @@ C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\ob
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.genruntimeconfig.cache
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\ref\NovaHarvest.Web.dll
 C:\Users\chris\Desktop\Proyecto-Pablo\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-2fs45ou1eb-2fs45ou1eb.gz
+C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.RazorAssemblyInfo.cache
+C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.RazorAssemblyInfo.cs
+C:\Users\alumno.DAM2-14\Desktop\DWES-Pablo\novaharvest-web\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-m2a1grfbc1-m2a1grfbc1.gz
