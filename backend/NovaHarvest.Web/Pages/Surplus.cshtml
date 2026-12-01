@@ -44,6 +44,8 @@ else
 
 <p>Estado: @Model.Status</p>
 
+<p>Urgente?: @Model.IsUrgent</p>
+
 <p>Nota del productor: @(Model.Surplus.Note ?? "Sin observaciones")</p>
 
 <button disabled="@Model.IsSoldOut">Reservar</button>

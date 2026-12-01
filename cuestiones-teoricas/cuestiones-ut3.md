@@ -94,8 +94,62 @@
 
 ## 7. Tipos y operadores
 
-    
+        Dato            Tipo	Operadores	    ¿Por qué ese tipo?
+    AvailableKg	        int	        -	    Son kilos enteros disponibles.
+    Boxes	            int	        /	    Representa el número de cajas completas.
+    LooseKg	            int	        %	    Obtiene los kilos que sobran después de llenar cajas.
+    DiscountedPrice	    decimal	    * -	    Es un precio, por lo que necesitamos precisión decimal.
+    SurplusValue	    decimal	    *	    Es el valor monetario total del excedente.
+    ConsumeBefore	    DateTime	+   	Representa una fecha concreta.
+    DaysToConsume	    int	        -	    Es la diferencia de días entre dos fechas.
+    Status	            string		        Almacena un texto que indica el estado.
+    IsUrgent	        bool	    <= &&	Indica si se cumple una condición de urgencia.
+    IsSoldOut	        bool	    ==	    Indica si se ha agotado el producto.
+
+- ¿Por qué RemainingKg / BoxKg da cajas completas?
+    Porque ambos son tipo int y por eso da numeros enteros
+
+- ¿Qué pasaría si los kilos fueran decimal?
+    Pues 223,5 / 5 = 44,7
+    Obtendríamos 44,7 cajas y sobraría 0,7 cajas y no podemos contar así cajas enteras. Tendriamos que redondear y poner los kg que sobran.
+
+- ¿Qué escribe Razor si muestras directamente un bool?
+    Devuelve el valor booleano en texto ya sea True o False
+
+- ¿Y un null?
+    No mostraría nada
 
 ## 8. Cultura
+
+- En mi caso no he notado diferencia porque eso hace que se pongan en español y si lo desactivo mi Window ya de por si tiene español, entonces por eso no se nota la diferencia de tenerla o no.
+
 ## 9. Ámbito
+
+-  Con SiteStats, ¿qué ve otro navegador, y qué pasa tras docker compose restart backend?
+    Pues con otro navegador se ve lo mismo y si recargo se aumenta en los dos
+
+- ¿Qué ocurre tras docker compose restart backend?
+    Que el contador vuelve a empezar desde 0
+
+- ¿Por qué el layout no puede leer una variable de Status.cshtml?
+    Son archivos diferentes. La variable local que declaras en la página solo existe dentro de esa página y el layout no puede acceder a ella.
+
+- ¿Cómo recibe el título?
+    Se utiliza ViewData, que permite compartir datos entre la página y el layout.
+
 ## 10. PageModel
+
+-  ¿Qué has puesto en SurplusModel y qué en Surplus.cshtml, y por qué?
+    En Surplus.cshtml.cs he puesto los datos y los cálculos, como los kilos disponibles, el descuento y las cajas. En Surplus.cshtml he puesto el HTML que muestra esos datos al usuario.
+    Y lo he hecho así para separar la parte lógica con el HTML.
+
+- Cita un cálculo concreto
+    AvailableKg = Surplus.AvailableKg - Surplus.ReservedKg;
+
+- Si cargas /surplus tres veces, ¿cuántos objetos SurplusModel se crean y cuánto vive cada uno? 
+    Se crean 3 , uno por petición y duran hasta que deje de utilizarse o se cierre el docker o el servidor
+
+- ¿Y el contador de SiteStats? 
+    Al ser un contador estático se comparte entre todas las peticiones y se mantiene mientras el servidor siga activo.
+
+    
